@@ -1,0 +1,5 @@
+def Spurs_anthem(players):
+    print(f'Glory, glory, Tottenham Hotspur {players}!')
+Spurs_anthem('Son')
+Spurs_anthem('Harry')
+Spurs_anthem('Davis')

@@ -1,0 +1,4 @@
+def function1(x):
+    z = x * 2
+    return z 
+print(function1(5))

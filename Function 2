@@ -1,0 +1,21 @@
+def add(x, y):
+    z = x + y
+    return z
+
+def minus(x, y):
+    z = x - y
+    return z
+
+def multi(x, y):
+    z = x * y
+    return z
+
+def divide(x, y):
+    z = x / y
+    return z
+
+print (add(1,2)) 
+print(minus(3, 4))
+print(multi(5, 6))
+print(divide(7, 8))
+

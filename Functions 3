@@ -1,0 +1,6 @@
+def full(first):
+  first = first.capitalize()
+  return first + '!'
+
+full_name = full('sara')
+print(full_name)
